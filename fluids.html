@@ -1413,6 +1413,46 @@ html body.is-inner .panel.soft .blk-tabgroup .xtabs > .tablist{background:#DCDCD
 }
 
 
+.fflip-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:10px}
+@media (min-width:981px){.fflip-grid{grid-template-columns:repeat(2,calc(min(100vw, 1440px) * 3 / 7))}}
+.fflip{display:block;perspective:1400px;height:400px;color:#231F20;text-decoration:none;outline:none}
+.fflip-in{position:relative;width:100%;height:100%;transition:transform .6s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.fflip:hover .fflip-in,.fflip:focus-visible .fflip-in{transform:rotateY(180deg)}
+.fflip:focus-visible{outline:2px solid #FF2222;outline-offset:3px}
+.fflip-front,.fflip-back{position:absolute;inset:0;-webkit-backface-visibility:hidden;backface-visibility:hidden;display:flex;
+  flex-direction:column;background:#fff;color:#231F20;border:1px solid rgba(35,31,32,.12)}
+.fflip:nth-child(even) .fflip-front{border-left-width:0}
+.fflip:nth-child(n+3) .fflip-front,.fflip:nth-child(n+3) .fflip-back{border-top-width:0}
+.fflip-front{align-items:center;justify-content:center;gap:22px;padding:34px}
+.fflip-front svg.tile{width:clamp(120px,11vw,156px);height:auto;aspect-ratio:1;margin:0}
+.fflip h3{font-size:clamp(22px,1.7vw,26px);font-weight:400;line-height:1.25;margin:0;color:#231F20}
+.fflip-back{transform:rotateY(180deg);padding:24px 30px 24px 31px;border-left:3px solid #FF2222}
+.fflip-mol{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+.fflip-mol img{display:block;max-width:100%;max-height:100%;object-fit:contain;border-radius:0}
+.fflip-foot{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding-top:14px}
+.fflip-go{font-size:15.5px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:#FF2222;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.fflip-in{transition:none}}
+@media (max-width:640px){
+  .fflip-grid{grid-template-columns:1fr}
+  .fflip:nth-child(even) .fflip-front{border-left-width:1px}
+  .fflip:nth-child(n+2) .fflip-front,.fflip:nth-child(n+2) .fflip-back{border-top-width:0}
+}
+@media (max-width:640px) and (hover:hover){.fflip{height:360px}}
+
+@media (hover:none){
+  .fflip{height:auto;perspective:none}
+  .fflip-in,.fflip:hover .fflip-in,.fflip:focus-visible .fflip-in{transform:none;height:auto;display:flex;flex-direction:column}
+  .fflip-front,.fflip-back{position:relative;inset:auto;transform:none;-webkit-backface-visibility:visible;backface-visibility:visible}
+  .fflip-front{padding:30px 22px 8px;border-bottom-width:0}
+  .fflip-back{flex:1;padding:10px 22px 22px;border-top-width:0;border-left-width:1px;border-left-color:rgba(35,31,32,.12)}
+  .fflip:nth-child(even) .fflip-back{border-left-width:0}
+  .fflip-mol img{max-height:240px}
+  .fflip-foot h3{display:none}
+  .fflip-foot{justify-content:center}
+}
+@media (hover:none) and (max-width:640px){.fflip:nth-child(even) .fflip-back{border-left-width:1px}}
+
+
 .cflip.mr{height:170px}
 .cflip.mr .cf-front{flex-direction:column;gap:14px;text-align:center;padding:16px 10px}
 .cflip.mr .cf-front h3{font-size:17.5px;font-weight:500;color:var(--ink);line-height:1.3}
@@ -1657,7 +1697,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-list"><h2 class="blk-title">Our fluid families</h2><ul class="ptiles n4"><li><a class="ptile" href="fluid-chlorine.html"><div class="ph"><img src="assets/chlorine-yellow-valve-pallet.jpg" alt="Large actuated descote valve with a yellow body, packed on its pallet" loading="lazy" width="2560" height="1440"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">17</text><text class="s" x="36" y="44" font-size="30">Cl</text><text class="l" x="36" y="62">Chlorine</text></svg></div><div class="tx"><h3>Chlorine related</h3><p>Chlorine, hydrogen chloride (HCl) and phosgene: PVC, isocyanates, chloromethanes and more.</p><span class="go">Discover<span aria-hidden="true">&nbsp;→</span></span></div></a></li><li><a class="ptile" href="fluid-fluorine.html"><div class="ph"><img src="assets/ph2-actuated-valve.jpg" alt="Actuated descote valve on an installation" loading="lazy" width="1086" height="1448"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">9</text><text class="s" x="36" y="44" font-size="30">F</text><text class="l" x="36" y="62">Fluorine</text></svg></div><div class="tx"><h3>Fluorine related</h3><p>Hydrogen fluoride (HF) and fluorinated gases: refrigerants, HF alkylation, semiconductors, the nuclear fuel cycle.</p><span class="go">Discover<span aria-hidden="true">&nbsp;→</span></span></div></a></li><li><a class="ptile" href="fluid-cn.html"><div class="ph"><img src="assets/ph2-chemicals.jpg" alt="Globe valves on a chemical plant pipe rack" loading="lazy" width="1400" height="1050"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">6 · 7</text><text class="s" x="36" y="44" font-size="30">CN</text><text class="l" x="36" y="62">Cyanide</text></svg></div><div class="tx"><h3>Cyanide related</h3><p>Hydrogen cyanide (HCN): methyl methacrylate (MMA) and acrylic glass, amino acids, acrylic rubber.</p><span class="go">Discover<span aria-hidden="true">&nbsp;→</span></span></div></a></li><li><a class="ptile" href="fluid-other.html"><div class="ph"><img src="assets/ph2-protective-suits.jpg" alt="Operators in protective suits and masks" loading="lazy" width="3000" height="1016"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16"></text><text class="s" x="36" y="44" font-size="30">+</text><text class="l" x="36" y="62">Other</text></svg></div><div class="tx"><h3>Other critical applications</h3><p>High-pressure hydrogen, bromine, ethylene oxide, molten salts, ammonia and other severe services.</p><span class="go">Discover<span aria-hidden="true">&nbsp;→</span></span></div></a></li></ul></div>
+<div class="blk blk-list"><h2 class="blk-title">Our fluid families</h2><div class="fflip-grid"><a class="fflip" href="fluid-chlorine.html"><div class="fflip-in"><div class="fflip-front"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">17</text><text class="s" x="36" y="44" font-size="30">Cl</text><text class="l" x="36" y="62">Chlorine</text></svg><h3>Chlorine related</h3></div><div class="fflip-back"><div class="fflip-mol"><img src="assets/molecules-chlorine.png" alt="Chlorine-related fluids: hydrogen chloride (A-HCl), chlorine (Cl2), vinyl chloride (VCM), isocyanates (MDI, TDI, HDI), phosgene (COCl2)" loading="lazy" width="216" height="306"></div><div class="fflip-foot"><h3 aria-hidden="true">Chlorine related</h3><span class="fflip-go">Discover<span aria-hidden="true">&nbsp;→</span></span></div></div></div></a><a class="fflip" href="fluid-fluorine.html"><div class="fflip-in"><div class="fflip-front"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">9</text><text class="s" x="36" y="44" font-size="30">F</text><text class="l" x="36" y="62">Fluorine</text></svg><h3>Fluorine related</h3></div><div class="fflip-back"><div class="fflip-mol"><img src="assets/molecules-fluorine.png" alt="Fluorine-related fluids: fluorine (F2), hydrogen fluoride (A-HF), NF3, BF3, ClF3, uranium hexafluoride (UF6)" loading="lazy" width="188" height="282"></div><div class="fflip-foot"><h3 aria-hidden="true">Fluorine related</h3><span class="fflip-go">Discover<span aria-hidden="true">&nbsp;→</span></span></div></div></div></a><a class="fflip" href="fluid-cn.html"><div class="fflip-in"><div class="fflip-front"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">6 · 7</text><text class="s" x="36" y="44" font-size="30">CN</text><text class="l" x="36" y="62">Cyanide</text></svg><h3>Cyanide related</h3></div><div class="fflip-back"><div class="fflip-mol"><img src="assets/molecules-cyanide.png" alt="Cyanide-related fluid: hydrogen cyanide (HCN)" loading="lazy" width="168" height="170"></div><div class="fflip-foot"><h3 aria-hidden="true">Cyanide related</h3><span class="fflip-go">Discover<span aria-hidden="true">&nbsp;→</span></span></div></div></div></a><a class="fflip" href="fluid-other.html"><div class="fflip-in"><div class="fflip-front"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16"></text><text class="s" x="36" y="44" font-size="30">+</text><text class="l" x="36" y="62">Other</text></svg><h3>Other critical applications</h3></div><div class="fflip-back"><div class="fflip-mol"><img src="assets/molecules-other.png" alt="Other critical fluids: ethylene oxide (EO), hydrogen (H2), bromine (Br2), ammonia (NH3), molten salts" loading="lazy" width="369" height="334"></div><div class="fflip-foot"><h3 aria-hidden="true">Other critical applications</h3><span class="fflip-go">Discover<span aria-hidden="true">&nbsp;→</span></span></div></div></div></a></div></div>
       </div>
     </div>
   </section>
