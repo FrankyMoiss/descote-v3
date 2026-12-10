@@ -1458,6 +1458,12 @@ body.is-home #explore-solutions{max-width:none}
 }
 @media (max-width:640px) and (hover:hover){.ptf{height:240px}}
 
+@media (min-width:981px){
+  .form,.form-grid{column-gap:0 !important}
+  .form .field input,.form .field select,.form .field textarea,.form-grid .field input,.form-grid .field select,.form-grid .field textarea{width:calc(100% + 1px);border-radius:0}
+  .cols > :first-child:has(form.form){padding-right:0 !important}
+}
+
 .refcats{margin-top:10px;border-top:1px solid var(--line)}
 .rc{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,4fr);border-bottom:1px solid var(--line)}
 .rc-txt{padding:24px 28px 24px 0}
