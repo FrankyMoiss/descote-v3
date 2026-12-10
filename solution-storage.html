@@ -1486,24 +1486,6 @@ body.is-home #explore-solutions{max-width:none}
 }
 
 
-#fluid-families .ptile .ph::after{content:"";position:absolute;inset:auto 0 0 0;height:55%;background:linear-gradient(to top,rgba(35,31,32,.45),rgba(35,31,32,0));pointer-events:none}
-#fluid-families .ptile .ph svg.tile{left:24px;top:auto;bottom:24px;width:108px;height:108px;z-index:1;
-  filter:drop-shadow(0 6px 16px rgba(0,0,0,.28));transition:transform .5s cubic-bezier(.2,.7,.2,1),opacity .5s}
-#fluid-families .ptile .ph svg.tile rect{fill:#fff;stroke:#fff;transition:fill .3s,stroke .3s}
-#fluid-families .ptile .ph svg.tile text{transition:fill .3s}
-#fluid-families .ptile:hover .ph svg.tile,#fluid-families .ptile:focus-visible .ph svg.tile{transform:translateY(-6px) scale(1.06)}
-#fluid-families .ptile:hover .ph svg.tile rect,#fluid-families .ptile:focus-visible .ph svg.tile rect{fill:#FF2222;stroke:#FF2222}
-#fluid-families .ptile:hover .ph svg.tile text,#fluid-families .ptile:focus-visible .ph svg.tile text{fill:#fff}
-#fluid-families.anim .ptiles > li .ph svg.tile{opacity:0;transform:translateY(22px) scale(.86)}
-#fluid-families.anim .ptiles > li.in .ph svg.tile{opacity:1;transform:none}
-#fluid-families.anim .ptiles > li:nth-child(2) .ph svg.tile{transition-delay:.12s}
-#fluid-families.anim .ptiles > li:nth-child(3) .ph svg.tile{transition-delay:.24s}
-#fluid-families.anim .ptiles > li:nth-child(4) .ph svg.tile{transition-delay:.36s}
-#fluid-families.anim .ptiles > li.in:hover .ph svg.tile{transition-delay:0s;transform:translateY(-6px) scale(1.06)}
-@media (max-width:640px){#fluid-families .ptile .ph svg.tile{width:72px;height:72px;left:14px;bottom:14px}}
-@media (prefers-reduced-motion:reduce){#fluid-families .ptile .ph svg.tile{transition:none}}
-
-
 html[data-mode="nuit"] body.is-inner main{--ink:#f2f1ef;--body:rgba(255,255,255,.8);--muted:rgba(255,255,255,.66);--line:rgba(255,255,255,.14);color:var(--ink)}
 html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head-fig,.fig,.fam,.card-fig,.cert,.case,.hook,.lcard,.skills li,.ind-tile,.blk .blk-note,.g-item,.fc-fig,.ptile,.lgrid.compact,table.range,.cf-front,.cf-back,.doc-card,.callout-red,.prose th,.ptc-card,.litl,.cat-card,.ptf-pe,.rc-fig,.car-ctrl button,.chipsbar button,.filters button,.fsel select,.field input,.field select,.field textarea,.skill-nav a,.search-page form,.blk-tabgroup .xtabs > .tablist){--ink:#231F20;--body:#4B4A48;--muted:#706E6A;--line:rgba(35,31,32,.09)}
 html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head-fig,.fig,.fam,.card-fig,.cert,.case,.hook,.lcard,.skills li,.ind-tile,.blk .blk-note,.g-item,.fc-fig,.ptile,.lgrid.compact,table.range,.cf-front,.cf-back,.doc-card,.callout-red,.prose th,.ptc-card,.litl,.cat-card,.ptf-pe,.rc-fig){color:var(--ink)}
@@ -1553,7 +1535,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
       <ul class="menu-list">
         <li><details>
           <summary>Solutions<svg class="cv" viewBox="0 0 9 9" aria-hidden="true"><path d="M1.6 3.2L4.5 6.1 7.4 3.2"/></svg></summary>
-          <ul><li><a class="all" href="solutions.html">All solutions</a></li><li class="lvl1"><a href="solutions.html#pre-engineered">Pre-engineered solutions</a><ul class="sub"><li><a href="solution-process-piping.html">Process / Piping</a></li><li><a href="solution-instrumentation.html">Instrumentation</a></li><li><a href="solution-storage.html">Storage</a></li><li><a href="solution-transport.html">Transport</a></li><li><a href="solution-fluid-transfer.html">Fluid transfer / Jet &amp; Ejectors</a></li></ul></li><li class="lvl1"><a href="solution-tailor-made.html">Tailor-made engineering</a></li><li class="lvl1 cat-entry"><a href="all-our-solutions.html">All our Solutions: full range</a></li></ul>
+          <ul><li><a class="all" href="solutions.html">All solutions</a></li><li class="lvl1"><a href="solutions.html#pre-engineered">Pre-engineered solutions</a><ul class="sub"><li><a href="solution-process-piping.html">Process / Piping</a></li><li><a href="solution-instrumentation.html">Instrumentation</a></li><li><a href="solution-storage.html">Storage</a></li><li><a href="solution-transport.html">Transport</a></li><li><a href="solution-fluid-transfer.html">Fluid transfer / Jet &amp; Ejectors</a></li></ul></li><li class="lvl1"><a href="solution-tailor-made.html">Tailor-made engineering</a></li></ul>
         </details></li>
         <li><details>
           <summary>Fluids &amp; applications<svg class="cv" viewBox="0 0 9 9" aria-hidden="true"><path d="M1.6 3.2L4.5 6.1 7.4 3.2"/></svg></summary>
@@ -1606,7 +1588,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-products" id="products"><h2 class="blk-title">Our solutions</h2><ul class="pgrid n2 big"><li class="ptc"><p class="ptc-type">Tank top</p><div class="ptc-card"><figure class="ptc-fig photo"><img src="assets/storage-tank-top.jpg" alt="descote valves mounted on top of a storage tank" loading="lazy"></figure><h3>Model 2200</h3><p>Dual Tek, bellows protected from the flow.</p></div></li><li class="ptc"><p class="ptc-type">Tank bottom</p><div class="ptc-card"><figure class="ptc-fig photo"><img src="assets/ph2-tank-outlet.jpg" alt="Actuated valve on a tank bottom outlet" loading="lazy"></figure><h3>Model 2300</h3><p>Dual Tek, liquid outlet.</p></div></li></ul><p class="links"><a class="more" href="all-our-solutions.html">All our Solutions: the full range<span aria-hidden="true">&nbsp;→</span></a></p></div>
+<div class="blk blk-families"><h2 class="blk-title">Our solutions</h2><div class="fam-grid"><article class="fam"><div class="fam-body"><h3>Dual Tek tank valves</h3><p>The Dual Tek system combines a bellows sealed angle isolation valve with an internal safety check valve, at the top or bottom of large tanks. Standard range 1" to 8", Class 150 to 600, remotely operated.</p><ul class="variants"><li>2200 – tank top, bellows protected from the flow</li><li>2300 – tank bottom, liquid outlet</li></ul></div></article></div></div>
       </div>
     </div>
   </section>
@@ -1614,19 +1596,11 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-options" id="options"><h2 class="blk-title">Options</h2><div class="cflip-grid opt-grid"><article class="cflip opt static"><div class="cf-in"><div class="cf-front"><span class="pk-box"><svg viewBox="0 0 40 38" class="pk-onoff" aria-hidden="true"><path d="M1 13L39 37V13L1 37ZM20 25V13"/><rect x="12.5" y="1" width="15" height="12"/></svg></span><h3>Remote operation</h3><p>Remotely operated isolation.</p></div></div></article></div></div>
+<div class="blk blk-literature"><h2 class="blk-title">Related literature</h2><ul class="docs"><li class="doc"><div class="doc-main"><h3>Storage tank valves, Models 2200 &amp; 2300</h3><p class="doc-meta"></p></div><div class="doc-side"><a class="btn small" href="literature.html?doc=Storage%20tank%20valves%2C%20Models%202200%20%26%202300#request-documents">Request</a></div></li></ul><p class="links"><a class="more" href="literature.html">All literature<span aria-hidden="true">&nbsp;→</span></a></p></div>
       </div>
     </div>
   </section>
   <section class="panel section ip soft">
-    <div class="wrap">
-      <div class="grid-lines" aria-hidden="true"></div>
-      <div class="inner">
-<div class="blk blk-scope" id="manufacturing-range"><h2 class="blk-title">Manufacturing range</h2><div class="cflip-grid scope-grid"><article class="cflip scope" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="pk-box"><svg viewBox="0 0 40 26" class="pk-technology" aria-hidden="true"><path d="M1 1L39 25V1L1 25Z"/></svg></span><h3>Valve technology</h3></div><div class="cf-back"><h3>Valve technology</h3><p>Bellows sealed angle valve with internal safety check valve (Dual Tek)</p></div></div></article><article class="cflip scope" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="pk-box"><svg viewBox="0 0 40 40" class="pk-angle" aria-hidden="true"><path d="M1 1H30L16 24ZM39 9V39L16 24Z"/></svg></span><h3>Installation</h3></div><div class="cf-back"><h3>Installation</h3><p>Tank top (2200) · Tank bottom (2300)</p></div></div></article><article class="cflip scope" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="pk-box"><svg viewBox="0 0 40 38" class="pk-onoff" aria-hidden="true"><path d="M1 13L39 37V13L1 37ZM20 25V13"/><rect x="12.5" y="1" width="15" height="12"/></svg></span><h3>Valve function</h3></div><div class="cf-back"><h3>Valve function</h3><p>Remotely operated</p></div></div></article><article class="cflip scope" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="pk-box"><svg viewBox="0 0 40 40" class="pk-dimensions" aria-hidden="true"><path d="M7 1H35A4 4 0 0 1 39 5V35A4 4 0 0 1 35 39H32M23 39H11A4 4 0 0 1 7 35V22M7 13V5A4 4 0 0 1 11 1"/><path d="M3 22H11L7 16ZM23 35V43L29 39Z" fill="currentColor" stroke="none"/></svg></span><h3>Dimensions</h3></div><div class="cf-back"><h3>Dimensions</h3><p>DN25 (1&quot;) to DN200 (8&quot;)</p></div></div></article><article class="cflip scope" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="pk-box"><svg viewBox="0 0 40 40" class="pk-rating" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="5"/><path d="M8 27A13 13 0 1 1 32 27"/><path d="M20 10V13M11.5 13.5L13.5 15.5M28.5 13.5L26.5 15.5M8.5 21H11M31.5 21H29" stroke-width="1.2"/><path d="M20 25L24 15"/><circle cx="20" cy="25" r="2.2"/></svg></span><h3>Rating</h3></div><div class="cf-back"><h3>Rating</h3><p>PN25 to PN100 (Class 150 to 600)</p></div></div></article><article class="cflip scope" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="pk-box"><svg viewBox="0 0 40 40" class="pk-temperature" aria-hidden="true"><path d="M16.5 25V6A3.5 3.5 0 0 1 23.5 6V25A7 7 0 1 1 16.5 25Z"/><circle cx="20" cy="30.5" r="3.2" fill="currentColor"/><path d="M20 28V12M27 6H31M27 10H31M27 14H31" stroke-width="1.2"/></svg></span><h3>Temperature</h3></div><div class="cf-back"><h3>Temperature</h3><p>−101 °C (−150 °F) to 400 °C (750 °F)</p></div></div></article></div></div>
-      </div>
-    </div>
-  </section>
-  <section class="panel section ip">
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
@@ -1634,15 +1608,15 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
       </div>
     </div>
   </section>
-  <section class="panel section ip soft">
+  <section class="panel section ip">
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-litlinks" id="literature"><h2 class="blk-title">Related literature</h2><ul class="litl-grid"><li><a class="litl" href="literature.html?doc=Chemical%20program%3A%20descote%20in%20the%20chemical%20industry#request-documents"><span class="litl-k">Industry brochure</span><span class="litl-t">Chemicals</span><span class="litl-go">Request<span aria-hidden="true">&nbsp;→</span></span></a></li><li><a class="litl" href="literature.html?doc=Agrochemical%20industry%20brochure#request-documents"><span class="litl-k">Industry brochure</span><span class="litl-t">Agrochemicals</span><span class="litl-go">Request<span aria-hidden="true">&nbsp;→</span></span></a></li><li><a class="litl" href="literature.html?doc=Petrochemical%20industry%20brochure#request-documents"><span class="litl-k">Industry brochure</span><span class="litl-t">Petrochemicals</span><span class="litl-go">Request<span aria-hidden="true">&nbsp;→</span></span></a></li><li><a class="litl" href="literature.html?doc=Nuclear%20program%3A%20descote%20in%20the%20nuclear%20industry#request-documents"><span class="litl-k">Industry brochure</span><span class="litl-t">Nuclear</span><span class="litl-go">Request<span aria-hidden="true">&nbsp;→</span></span></a></li></ul><p class="links"><a class="more" href="literature.html">All literature<span aria-hidden="true">&nbsp;→</span></a></p></div>
+<div class="blk blk-cases"><h2 class="blk-title">Proven in the field</h2><div class="case-grid"><article class="case"><figure class="card-fig photo case-fig" tabindex="0"><img src="assets/cs-chlorine-storage-400.jpg" alt="descote valves in the stores, crated for shipment." loading="lazy" width="1800" height="910"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">17</text><text class="s" x="36" y="44" font-size="30">Cl</text><text class="l" x="36" y="62">Chlorine</text></svg><figcaption>descote valves in the stores, crated for shipment.</figcaption></figure><div class="case-body"><p class="meta">Europe · Liquid and gaseous chlorine</p><h3>400 valves for a new chlorine storage unit</h3></div></article><article class="case"><figure class="card-fig photo case-fig" tabindex="0"><img src="assets/cs-chlorine-storage-asia.jpg" alt="Motorized valve mounted directly beneath a large storage vessel." loading="lazy" width="900" height="1200"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">17</text><text class="s" x="36" y="44" font-size="30">Cl</text><text class="l" x="36" y="62">Chlorine</text></svg><figcaption>Motorized valve mounted directly beneath a large storage vessel.</figcaption></figure><div class="case-body"><p class="meta">Asia · Liquid chlorine</p><h3>Liquid chlorine storage tanks</h3></div></article></div><p class="links"><a class="more" href="case-studies.html">All case studies<span aria-hidden="true">&nbsp;→</span></a></p></div>
       </div>
     </div>
   </section>
-  <section class="panel section ip final">
+  <section class="panel section ip soft final">
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
@@ -1950,15 +1924,6 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     });
     apply();
   });
-
-  // --- V3 : Fluids & applications : les cases d'éléments entrent à l'écran l'une après l'autre ---
-  (function(){
-    var box=document.getElementById('fluid-families');
-    if(!box||still||!('IntersectionObserver' in window)) return;
-    box.classList.add('anim');
-    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); },{threshold:.35});
-    box.querySelectorAll('.ptiles > li').forEach(function(li){ io.observe(li); });
-  })();
 })();
 </script>
 
