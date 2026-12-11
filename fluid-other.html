@@ -1453,6 +1453,27 @@ html body.is-inner .panel.soft .blk-tabgroup .xtabs > .tablist{background:#DCDCD
 @media (hover:none) and (max-width:640px){.fflip:nth-child(even) .fflip-back{border-left-width:1px}}
 
 
+.ptf.ptf-div{height:auto;min-height:300px}
+.ptf-div .ptf-in{display:grid;height:100%;min-height:300px}
+.ptf-div .ptf-front,.ptf-div .ptf-back{position:relative;inset:auto;grid-area:1/1}
+.ptf-div:focus-within .ptf-in{transform:rotateY(180deg)}
+.ptf-div .ptf-back{pointer-events:none}
+.ptf-div:hover .ptf-back,.ptf-div:focus-within .ptf-back{pointer-events:auto}
+.ptf-div .ptf-back h3 a{color:inherit}
+.ptf-div .ptf-back h3 a:hover{color:#FF2222}
+.ptf-div .ptf-back .ptf-go a{color:inherit;border-bottom:1px solid transparent;transition:border-color .2s}
+.ptf-div .ptf-back .ptf-go a:hover{border-bottom-color:currentColor}
+.ptf-div .ptf-back a:focus-visible{outline:2px solid #FF2222;outline-offset:2px}
+html[data-mode="nuit"] body.is-inner .ptf-div.ptf-pe{--ink:#231F20;--body:#4B4A48;--muted:#706E6A;--line:rgba(35,31,32,.09)}
+html[data-mode="nuit"] body.is-inner .ptf-div.ptf-pe .variants li:has(a){background:rgba(35,31,32,.07);color:#4B4A48}
+html[data-mode="nuit"] body.is-inner .ptf-div.ptf-pe .variants li a{color:#4B4A48}
+
+@media (hover:none){
+  .ptf-div .ptf-in,.ptf-div:focus-within .ptf-in{display:flex;transform:none}
+  .ptf-div .ptf-back{pointer-events:auto}
+}
+
+
 .cflip.mr{height:170px}
 .cflip.mr .cf-front{flex-direction:column;gap:14px;text-align:center;padding:16px 10px}
 .cflip.mr .cf-front h3{font-size:17.5px;font-weight:500;color:var(--ink);line-height:1.3}
@@ -1725,7 +1746,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-families"><h2 class="blk-title">Solutions for this fluid</h2><div class="fam-grid"><article class="fam"><div class="fam-body"><h3><a href="solutions.html#pre-engineered">Pre-engineered solutions</a></h3><p>Manual, on-off and control valves (2100BAT, 2500 series), instrumentation valves 2020, and Dual Tek tank valves 2200 and 2300 for liquefied gases such as ammonia.</p><ul class="variants"><li><a href="solution-process-piping.html">Process / Piping</a></li><li><a href="solution-instrumentation.html">Instrumentation</a></li><li><a href="solution-storage.html">Storage</a></li></ul><p class="links"><a class="more" href="solutions.html#pre-engineered">Pre-engineered solutions<span aria-hidden="true">&nbsp;→</span></a></p></div></article><article class="fam"><div class="fam-body"><h3><a href="solution-tailor-made.html">Tailor-made engineering</a></h3><p>Heated jacketed valves, special materials and tests: any valve your process requires, developed with you.</p><p class="links"><a class="more" href="solution-tailor-made.html">How we engineer it<span aria-hidden="true">&nbsp;→</span></a></p></div></article></div></div>
+<div class="blk blk-families"><h2 class="blk-title">Solutions for this fluid</h2><div class="ptf-pair"><div class="ptf ptf-div ptf-pe"><div class="ptf-in"><div class="ptf-front"><img src="assets/logo-descote-es-equipment-solutions.svg" alt="descote ES Equipment Solutions" width="1326" height="356"></div><div class="ptf-back"><h3><a href="solutions.html#pre-engineered">Pre-engineered solutions</a></h3><p>Manual, on-off and control valves (2100BAT, 2500 series), instrumentation valves 2020, and Dual Tek tank valves 2200 and 2300 for liquefied gases such as ammonia.</p><ul class="variants"><li><a href="solution-process-piping.html">Process / Piping</a></li><li><a href="solution-instrumentation.html">Instrumentation</a></li><li><a href="solution-storage.html">Storage</a></li></ul><p class="ptf-go"><a href="solutions.html#pre-engineered">Pre-engineered solutions<span aria-hidden="true">&nbsp;→</span></a></p></div></div></div><div class="ptf ptf-div ptf-tm"><div class="ptf-in"><div class="ptf-front"><img src="assets/logo-descote-ng-engineering-fond-sombre.svg" alt="descote NG Engineering" width="1326" height="356"></div><div class="ptf-back"><h3><a href="solution-tailor-made.html">Tailor-made engineering</a></h3><p>Heated jacketed valves, special materials and tests: any valve your process requires, developed with you.</p><p class="ptf-go"><a href="solution-tailor-made.html">How we engineer it<span aria-hidden="true">&nbsp;→</span></a></p></div></div></div></div></div>
       </div>
     </div>
   </section>

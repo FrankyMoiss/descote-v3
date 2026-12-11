@@ -1453,6 +1453,27 @@ html body.is-inner .panel.soft .blk-tabgroup .xtabs > .tablist{background:#DCDCD
 @media (hover:none) and (max-width:640px){.fflip:nth-child(even) .fflip-back{border-left-width:1px}}
 
 
+.ptf.ptf-div{height:auto;min-height:300px}
+.ptf-div .ptf-in{display:grid;height:100%;min-height:300px}
+.ptf-div .ptf-front,.ptf-div .ptf-back{position:relative;inset:auto;grid-area:1/1}
+.ptf-div:focus-within .ptf-in{transform:rotateY(180deg)}
+.ptf-div .ptf-back{pointer-events:none}
+.ptf-div:hover .ptf-back,.ptf-div:focus-within .ptf-back{pointer-events:auto}
+.ptf-div .ptf-back h3 a{color:inherit}
+.ptf-div .ptf-back h3 a:hover{color:#FF2222}
+.ptf-div .ptf-back .ptf-go a{color:inherit;border-bottom:1px solid transparent;transition:border-color .2s}
+.ptf-div .ptf-back .ptf-go a:hover{border-bottom-color:currentColor}
+.ptf-div .ptf-back a:focus-visible{outline:2px solid #FF2222;outline-offset:2px}
+html[data-mode="nuit"] body.is-inner .ptf-div.ptf-pe{--ink:#231F20;--body:#4B4A48;--muted:#706E6A;--line:rgba(35,31,32,.09)}
+html[data-mode="nuit"] body.is-inner .ptf-div.ptf-pe .variants li:has(a){background:rgba(35,31,32,.07);color:#4B4A48}
+html[data-mode="nuit"] body.is-inner .ptf-div.ptf-pe .variants li a{color:#4B4A48}
+
+@media (hover:none){
+  .ptf-div .ptf-in,.ptf-div:focus-within .ptf-in{display:flex;transform:none}
+  .ptf-div .ptf-back{pointer-events:auto}
+}
+
+
 .cflip.mr{height:170px}
 .cflip.mr .cf-front{flex-direction:column;gap:14px;text-align:center;padding:16px 10px}
 .cflip.mr .cf-front h3{font-size:17.5px;font-weight:500;color:var(--ink);line-height:1.3}
