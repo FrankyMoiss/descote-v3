@@ -1258,6 +1258,11 @@ html body.is-inner .panel.soft .blk-tabgroup .xtabs > .tablist{background:#DCDCD
 .cert-min .cm-nologo + h3{display:none}
 @media (min-width:981px){.cert-grid.cert-min-grid{grid-template-columns:repeat(6,minmax(0,1fr)) !important}}
 
+.cflip.cq{height:300px}
+.cflip.cq .cf-front{flex-direction:column;align-items:center;justify-content:flex-start;gap:14px;padding:28px 16px 22px;text-align:center}
+.cflip.cq .cf-back .cert-foot{padding-top:8px}
+@media (max-width:980px){.cflip.cq{height:330px}}
+
 .fig.photo img[src$="pe-instrumentation.jpg"]{object-position:18% 50%}
 
 @media (min-width:981px){
@@ -1468,6 +1473,15 @@ html body.is-inner .panel.soft .blk-tabgroup .xtabs > .tablist{background:#DCDCD
 html[data-mode="nuit"] body.is-inner .ptf-div.ptf-pe{--ink:#231F20;--body:#4B4A48;--muted:#706E6A;--line:rgba(35,31,32,.09)}
 html[data-mode="nuit"] body.is-inner .ptf-div.ptf-pe .variants li:has(a){background:rgba(35,31,32,.07);color:#4B4A48}
 html[data-mode="nuit"] body.is-inner .ptf-div.ptf-pe .variants li a{color:#4B4A48}
+
+.ptf-fams{list-style:none;margin:6px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 28px}
+.ptf-fams li{margin:0;min-width:0}
+.ptf-fams .ptf-fam{display:inline-block;font-size:18.5px;font-weight:500;line-height:1.3;color:inherit;border-bottom:1px solid transparent;transition:border-color .2s}
+.ptf-fams .ptf-fam span{color:#FF2222}
+.ptf-fams a.ptf-fam:hover{border-bottom-color:currentColor}
+.ptf-back .ptf-fams p{font-size:16.5px;line-height:1.45;margin:4px 0 0}
+.ptf-fams .variants{margin-top:7px}
+@media (max-width:640px){.ptf-fams{grid-template-columns:1fr;gap:14px}}
 
 @media (hover:none){
   .ptf-div .ptf-in,.ptf-div:focus-within .ptf-in{display:flex;transform:none}

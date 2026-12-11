@@ -1257,6 +1257,11 @@ html body.is-inner .panel.soft .blk-tabgroup .xtabs > .tablist{background:#DCDCD
 .cert-min .cm-nologo + h3{display:none}
 @media (min-width:981px){.cert-grid.cert-min-grid{grid-template-columns:repeat(6,minmax(0,1fr)) !important}}
 
+.cflip.cq{height:300px}
+.cflip.cq .cf-front{flex-direction:column;align-items:center;justify-content:flex-start;gap:14px;padding:28px 16px 22px;text-align:center}
+.cflip.cq .cf-back .cert-foot{padding-top:8px}
+@media (max-width:980px){.cflip.cq{height:330px}}
+
 .fig.photo img[src$="pe-instrumentation.jpg"]{object-position:18% 50%}
 
 @media (min-width:981px){
@@ -1467,6 +1472,15 @@ html body.is-inner .panel.soft .blk-tabgroup .xtabs > .tablist{background:#DCDCD
 html[data-mode="nuit"] body.is-inner .ptf-div.ptf-pe{--ink:#231F20;--body:#4B4A48;--muted:#706E6A;--line:rgba(35,31,32,.09)}
 html[data-mode="nuit"] body.is-inner .ptf-div.ptf-pe .variants li:has(a){background:rgba(35,31,32,.07);color:#4B4A48}
 html[data-mode="nuit"] body.is-inner .ptf-div.ptf-pe .variants li a{color:#4B4A48}
+
+.ptf-fams{list-style:none;margin:6px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 28px}
+.ptf-fams li{margin:0;min-width:0}
+.ptf-fams .ptf-fam{display:inline-block;font-size:18.5px;font-weight:500;line-height:1.3;color:inherit;border-bottom:1px solid transparent;transition:border-color .2s}
+.ptf-fams .ptf-fam span{color:#FF2222}
+.ptf-fams a.ptf-fam:hover{border-bottom-color:currentColor}
+.ptf-back .ptf-fams p{font-size:16.5px;line-height:1.45;margin:4px 0 0}
+.ptf-fams .variants{margin-top:7px}
+@media (max-width:640px){.ptf-fams{grid-template-columns:1fr;gap:14px}}
 
 @media (hover:none){
   .ptf-div .ptf-in,.ptf-div:focus-within .ptf-in{display:flex;transform:none}
@@ -1754,7 +1768,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-families"><div class="carousel" data-carousel><div class="car-head"><div class="car-copy"><h2 class="blk-title">Solutions for this industry</h2></div><div class="car-ctrl"><button type="button" class="prev" aria-label="Previous" aria-controls="solutions-for-this-industry-0">←</button><button type="button" class="next" aria-label="Next" aria-controls="solutions-for-this-industry-0">→</button></div></div><div class="track" id="solutions-for-this-industry-0" role="region" tabindex="0" aria-label="Solutions for this industry"><article class="fam"><div class="fam-body"><h3><a href="solution-process-piping.html">Process / Piping</a></h3><p>Bellows sealed globe valves, manual, on-off and control, with Euro Chlor approved models for chlorine.</p><p class="links"><a class="more" href="solution-process-piping.html">Explore the range<span aria-hidden="true">&nbsp;→</span></a></p></div></article><article class="fam"><div class="fam-body"><h3><a href="solution-instrumentation.html">Instrumentation</a></h3><p>Small-bore bellows sealed valves for gauges, transmitters and sampling points.</p><p class="links"><a class="more" href="solution-instrumentation.html">Explore the range<span aria-hidden="true">&nbsp;→</span></a></p></div></article><article class="fam"><div class="fam-body"><h3><a href="solution-storage.html">Storage</a></h3><p>Top and bottom tank valves for liquefied toxic gases, with remote closure.</p><p class="links"><a class="more" href="solution-storage.html">Explore the range<span aria-hidden="true">&nbsp;→</span></a></p></div></article><article class="fam"><div class="fam-body"><h3><a href="solution-transport.html">Transport</a></h3><p>Tank car valves, and Dual Tek valves for ISO tank containers.</p><p class="links"><a class="more" href="solution-transport.html">Explore the range<span aria-hidden="true">&nbsp;→</span></a></p></div></article><article class="fam"><div class="fam-body"><h3><a href="solution-tailor-made.html">Tailor-made engineering</a></h3><p>Valves defined with you when no existing design fits, such as heated jacketed valves.</p><p class="links"><a class="more" href="solution-tailor-made.html">How we engineer it<span aria-hidden="true">&nbsp;→</span></a></p></div></article></div></div></div>
+<div class="blk blk-families"><h2 class="blk-title">Solutions for this industry</h2><div class="ptf-pair"><div class="ptf ptf-div ptf-pe"><div class="ptf-in"><div class="ptf-front"><img src="assets/logo-descote-es-equipment-solutions.svg" alt="descote ES Equipment Solutions" width="1326" height="356"></div><div class="ptf-back"><h3><a href="solutions.html#pre-engineered">Pre-engineered solutions</a></h3><ul class="ptf-fams"><li><a class="ptf-fam" href="solution-process-piping.html">Process / Piping<span aria-hidden="true">&nbsp;→</span></a><p>Bellows sealed globe valves, manual, on-off and control, with Euro Chlor approved models for chlorine.</p></li><li><a class="ptf-fam" href="solution-instrumentation.html">Instrumentation<span aria-hidden="true">&nbsp;→</span></a><p>Small-bore bellows sealed valves for gauges, transmitters and sampling points.</p></li><li><a class="ptf-fam" href="solution-storage.html">Storage<span aria-hidden="true">&nbsp;→</span></a><p>Top and bottom tank valves for liquefied toxic gases, with remote closure.</p></li><li><a class="ptf-fam" href="solution-transport.html">Transport<span aria-hidden="true">&nbsp;→</span></a><p>Tank car valves, and Dual Tek valves for ISO tank containers.</p></li></ul></div></div></div><div class="ptf ptf-div ptf-tm"><div class="ptf-in"><div class="ptf-front"><img src="assets/logo-descote-ng-engineering-fond-sombre.svg" alt="descote NG Engineering" width="1326" height="356"></div><div class="ptf-back"><h3><a href="solution-tailor-made.html">Tailor-made engineering</a></h3><p>Valves defined with you when no existing design fits, such as heated jacketed valves.</p><p class="ptf-go"><a href="solution-tailor-made.html">How we engineer it<span aria-hidden="true">&nbsp;→</span></a></p></div></div></div></div></div>
       </div>
     </div>
   </section>
