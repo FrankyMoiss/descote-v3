@@ -1609,7 +1609,10 @@ body.is-home #explore-solutions{max-width:none}
 @media (min-width:981px){
   .gm-row{grid-template-columns:repeat(6,minmax(0,1fr));gap:0}
   .gm-row .gm-card{aspect-ratio:4/7}
-  .gm-row .gm-card:not(:nth-child(6n+1)) .gm-front{border-left-width:0}
+  
+  .gm-row .gm-card .gm-front{border-right-width:0}
+  .gm-row .gm-card:nth-child(6n) .gm-front{border-right-width:1px}
+  .gm-row .gm-card:last-child:not(:nth-child(6n)) .gm-front{box-shadow:1px 0 0 rgba(35,31,32,.12)}
   .gm-row .gm-card:nth-child(n+7) .gm-front{border-top-width:0}
 }
 @media (min-width:981px) and (max-width:1240px){.gm-mini{margin-bottom:6px}.gm-back{padding:12px 11px 12px 10px}.gm-row .gm-card{aspect-ratio:1/2}}
@@ -1631,7 +1634,11 @@ body.is-home #explore-solutions{max-width:none}
   .gm-v li{padding:4px 0}
   .gm-card:focus-visible{outline:none}
 }
-@media (hover:none) and (min-width:981px){.gm-row .gm-card:not(:nth-child(6n+1)) .gm-back{border-left-width:0}}
+@media (hover:none) and (min-width:981px){
+  .gm-row .gm-card .gm-back{border-right-width:0}
+  .gm-row .gm-card:nth-child(6n) .gm-back{border-right-width:1px}
+  .gm-row .gm-card:last-child:not(:nth-child(6n)) .gm-back{box-shadow:1px 0 0 rgba(35,31,32,.12)}
+}
 @media (max-width:640px){.gm-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
 
 .blk-more .links{margin-top:0}
@@ -1692,8 +1699,9 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
       <ul class="menu-list">
         <li><details>
           <summary>Solutions<svg class="cv" viewBox="0 0 9 9" aria-hidden="true"><path d="M1.6 3.2L4.5 6.1 7.4 3.2"/></svg></summary>
-          <ul><li><a class="all" href="solutions.html">All solutions</a></li><li class="lvl1"><a href="solutions.html#pre-engineered">Pre-engineered solutions</a><ul class="sub"><li><a href="solution-process-piping.html">Process / Piping</a></li><li><a href="solution-instrumentation.html">Instrumentation</a></li><li><a href="solution-storage.html">Storage</a></li><li><a href="solution-transport.html">Transport</a></li><li><a href="solution-fluid-transfer.html">Fluid transfer / Jet &amp; Ejectors</a></li></ul></li><li class="lvl1"><a href="solution-tailor-made.html">Tailor-made engineering</a></li><li class="lvl1"><a href="catalogue.html">Catalogue</a></li></ul>
+          <ul><li><a class="all" href="solutions.html">All solutions</a></li><li class="lvl1"><a href="solutions.html#pre-engineered">Pre-engineered solutions</a><ul class="sub"><li><a href="solution-process-piping.html">Process / Piping</a></li><li><a href="solution-instrumentation.html">Instrumentation</a></li><li><a href="solution-storage.html">Storage</a></li><li><a href="solution-transport.html">Transport</a></li><li><a href="solution-fluid-transfer.html">Fluid transfer / Jet &amp; Ejectors</a></li></ul></li><li class="lvl1"><a href="solution-tailor-made.html">Tailor-made engineering</a></li></ul>
         </details></li>
+        <li><a href="catalogue.html">Catalogue</a></li>
         <li><details>
           <summary>Fluids &amp; applications<svg class="cv" viewBox="0 0 9 9" aria-hidden="true"><path d="M1.6 3.2L4.5 6.1 7.4 3.2"/></svg></summary>
           <ul><li><a class="all" href="fluids.html">All fluids &amp; applications</a></li><li><a href="fluid-chlorine.html">Chlorine related</a></li><li><a href="fluid-fluorine.html">Fluorine related</a></li><li><a href="fluid-cn.html">Cyanide related</a></li><li><a href="fluid-other.html">Other critical applications</a></li></ul>
