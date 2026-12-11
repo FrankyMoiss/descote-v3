@@ -613,7 +613,7 @@ body.is-inner .panel.final > .wrap > .inner{padding-top:56px;padding-bottom:64px
   body.is-inner .panel.ip > .wrap > .inner{padding-top:44px;padding-bottom:52px}
 }
 
-.page-head.ph{position:relative;display:flex;align-items:flex-end;min-height:clamp(240px,29vw,420px);padding:0;overflow:hidden;background:#2a2a2a;color:#fff}
+.page-head.ph{position:relative;display:flex;align-items:flex-end;min-height:clamp(240px,29vw,420px);padding:0;overflow:hidden;background:#231F20;color:#fff}
 .ph .ph-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;max-width:none}
 
 .page-head.ph.ph-company{min-height:clamp(240px,29vw,640px)}
@@ -909,6 +909,7 @@ html body .crumbs span.marque{margin:0;color:inherit;display:inline}
 html body .page-head.ph h1.h1-slogan{display:block;max-width:none;text-shadow:none}
 html body .page-head.ph h1.h1-slogan::before{content:none}
 .h1-slogan img{display:block;width:clamp(330px,36vw,520px);height:auto;max-width:100%;filter:drop-shadow(0 1px 14px rgba(0,0,0,.35))}
+@media (min-width:981px){.h1-slogan img{width:calc(min(100vw,1440px) * 3 / 7)}}   
 .foot-top img.foot-logo{width:260px;height:auto}      
 .filter-items > [hidden]{display:none !important}   
 .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px 24px}
@@ -942,7 +943,7 @@ html body .page-head.ph h1.h1-slogan::before{content:none}
 
 
 .video-fig{margin-top:22px}
-.video-fig video{width:100%;aspect-ratio:16/9;height:auto;background:#0b0b0b;border-radius:var(--r)}
+.video-fig video{width:100%;aspect-ratio:16/9;height:auto;background:#231F20;border-radius:var(--r)}
 .video-fig figcaption{margin-top:10px;font-size:16px;color:var(--muted)}
 .challenge-fluids{margin-top:56px}
 .new-home .eyebrow{margin-bottom:34px}
@@ -985,7 +986,7 @@ html body .page-head.ph h1.h1-slogan::before{content:none}
 .g-img{aspect-ratio:4 / 5;display:flex;align-items:center;justify-content:center;padding:14px;background:#fff}
 .g-img{position:relative}
 .g-img img{position:absolute;inset:0;width:100%;height:100%;padding:inherit;box-sizing:border-box;object-fit:contain}
-.photo-gallery .g-img{aspect-ratio:3 / 2;padding:0;background:#111;overflow:hidden}
+.photo-gallery .g-img{aspect-ratio:3 / 2;padding:0;background:#231F20;overflow:hidden}
 .callout-red{background:var(--red);color:#fff;border-radius:var(--r);padding:40px 44px}
 .callout-red h2{color:#fff;font-size:clamp(24px,2.2vw,32px);font-weight:400;margin-bottom:12px}
 .callout-red p{color:#fff;font-size:19px;line-height:1.6;max-width:60ch}
@@ -1108,8 +1109,8 @@ table.range td{color:var(--body)}
 @media (min-width:981px){#pre-engineered.media-row,#fluid-transfer.media-row{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}}
 #pre-engineered .fig img{height:auto;aspect-ratio:1/1}
 
-.chips a,.tags a,.variants li:has(a),.g-tag{background:rgba(35,31,32,.07);color:#4B4A48}
-.variants li a{color:#4B4A48}
+.chips a,.tags a,.variants li:has(a),.g-tag{background:rgba(35,31,32,.07);color:#231F20}
+.variants li a{color:#231F20}
 .chips a:hover,.tags a:hover{background:rgba(35,31,32,.16);color:var(--ink)}
 .variants li:has(a):hover{background:rgba(35,31,32,.16)}
 
@@ -1469,18 +1470,9 @@ html body.is-inner .panel.soft .blk-tabgroup .xtabs > .tablist{background:#DCDCD
 .ptf-div .ptf-back .ptf-go a{color:inherit;border-bottom:1px solid transparent;transition:border-color .2s}
 .ptf-div .ptf-back .ptf-go a:hover{border-bottom-color:currentColor}
 .ptf-div .ptf-back a:focus-visible{outline:2px solid #FF2222;outline-offset:2px}
-html[data-mode="nuit"] body.is-inner .ptf-div.ptf-pe{--ink:#231F20;--body:#4B4A48;--muted:#706E6A;--line:rgba(35,31,32,.09)}
-html[data-mode="nuit"] body.is-inner .ptf-div.ptf-pe .variants li:has(a){background:rgba(35,31,32,.07);color:#4B4A48}
-html[data-mode="nuit"] body.is-inner .ptf-div.ptf-pe .variants li a{color:#4B4A48}
-
-.ptf-fams{list-style:none;margin:6px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 28px}
-.ptf-fams li{margin:0;min-width:0}
-.ptf-fams .ptf-fam{display:inline-block;font-size:18.5px;font-weight:500;line-height:1.3;color:inherit;border-bottom:1px solid transparent;transition:border-color .2s}
-.ptf-fams .ptf-fam span{color:#FF2222}
-.ptf-fams a.ptf-fam:hover{border-bottom-color:currentColor}
-.ptf-back .ptf-fams p{font-size:16.5px;line-height:1.45;margin:4px 0 0}
-.ptf-fams .variants{margin-top:7px}
-@media (max-width:640px){.ptf-fams{grid-template-columns:1fr;gap:14px}}
+html[data-mode="nuit"] body.is-inner .ptf-div.ptf-pe{--ink:#231F20;--body:#231F20;--muted:#231F20;--line:rgba(35,31,32,.09)}
+html[data-mode="nuit"] body.is-inner .ptf-div.ptf-pe .variants li:has(a){background:rgba(35,31,32,.07);color:#231F20}
+html[data-mode="nuit"] body.is-inner .ptf-div.ptf-pe .variants li a{color:#231F20}
 
 @media (hover:none){
   .ptf-div .ptf-in,.ptf-div:focus-within .ptf-in{display:flex;transform:none}
@@ -1523,7 +1515,7 @@ html[data-mode="nuit"] body.is-inner .ptf-div.ptf-pe .variants li a{color:#4B4A4
 .ptf-back .ptf-go{margin-top:6px;font-weight:500}
 .ptf-back .ptf-go span{color:#FF2222}
 .ptf-pe .ptf-front,.ptf-pe .ptf-back{background:#fff;color:#231F20}
-.ptf-pe .ptf-back p{color:#4B4A48}
+.ptf-pe .ptf-back p{color:#231F20}
 .ptf-pe .ptf-back .ptf-go{color:#231F20}
 .ptf-tm .ptf-front,.ptf-tm .ptf-back{background:#231F20;border-color:#231F20;color:#fff}
 .ptf-tm .ptf-back{border-left-color:#FF2222}
@@ -1595,27 +1587,28 @@ body.is-home #explore-solutions{max-width:none}
 .gm-back{transform:rotateY(180deg);padding:14px 14px 14px 13px;border-left:3px solid #FF2222;overflow:hidden}
 .gm-mini{display:block;flex:1 1 0;min-height:44px;width:100%;height:auto;object-fit:contain;object-position:center;margin:0 0 10px;border-radius:0}
 .gm-bname{margin:0;font-size:15px;line-height:1.25;font-weight:500;color:#231F20}
-.gm-type{margin:2px 0 0;font-size:12.5px;line-height:1.35;color:#4B4A48}
-.gm-text{margin:6px 0 0;font-size:13px;line-height:1.4;color:#4B4A48}
+.gm-type{margin:2px 0 0;font-size:12.5px;line-height:1.35;color:#231F20}
+.gm-text{margin:6px 0 0;font-size:13px;line-height:1.4;color:#231F20}
 .gm-v{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:1px}
-.gm-v li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;column-gap:6px;margin:0;padding:1px 0;font-size:13px;line-height:1.35;color:#4B4A48;cursor:default}
+.gm-v li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;column-gap:6px;margin:0;padding:1px 0;font-size:13px;line-height:1.35;color:#231F20;cursor:default}
 .gm-v li span{padding-left:11px;text-indent:-11px}
 .gm-v li b{font-weight:500;color:#231F20;text-align:right;white-space:nowrap}
 .gm-v li span::before{content:"";display:inline-block;border-style:solid;border-width:4px 0 4px 6px;
   border-color:transparent;margin-right:5px;vertical-align:1px}
 .gm-v li.on span{color:#231F20;font-weight:500}
 .gm-v li.on span::before{border-left-color:#FF2222}
-.gm-note{margin:6px 0 0;font-size:13px;line-height:1.4;color:#4B4A48}
+.gm-note{margin:6px 0 0;font-size:13px;line-height:1.4;color:#231F20}
 @media (prefers-reduced-motion:reduce){.gm-in{transition:none}}
 
 @media (min-width:981px){
   .gm-row{grid-template-columns:repeat(6,minmax(0,1fr));gap:0}
   .gm-row .gm-card{aspect-ratio:4/7}
   
-  .gm-row .gm-card .gm-front{border-right-width:0}
-  .gm-row .gm-card:nth-child(6n) .gm-front{border-right-width:1px}
-  .gm-row .gm-card:last-child:not(:nth-child(6n)) .gm-front{box-shadow:1px 0 0 rgba(35,31,32,.12)}
-  .gm-row .gm-card:nth-child(n+7) .gm-front{border-top-width:0}
+  .gm-row .gm-card .gm-front,.gm-row .gm-card .gm-back{border-right-width:0}
+  .gm-row .gm-card:nth-child(6n) .gm-front,.gm-row .gm-card:nth-child(6n) .gm-back{border-right-width:1px}
+  .gm-row .gm-card:last-child:not(:nth-child(6n)) .gm-front,
+  .gm-row .gm-card:last-child:not(:nth-child(6n)) .gm-back{box-shadow:1px 0 0 rgba(35,31,32,.12)}
+  .gm-row .gm-card:nth-child(n+7) .gm-front,.gm-row .gm-card:nth-child(n+7) .gm-back{border-top-width:0}
 }
 @media (min-width:981px) and (max-width:1240px){.gm-mini{margin-bottom:6px}.gm-back{padding:12px 11px 12px 10px}.gm-row .gm-card{aspect-ratio:1/2}}
 @media (min-width:981px) and (max-width:1080px){
@@ -1636,12 +1629,10 @@ body.is-home #explore-solutions{max-width:none}
   .gm-v li{padding:4px 0}
   .gm-card:focus-visible{outline:none}
 }
-@media (hover:none) and (min-width:981px){
-  .gm-row .gm-card .gm-back{border-right-width:0}
-  .gm-row .gm-card:nth-child(6n) .gm-back{border-right-width:1px}
-  .gm-row .gm-card:last-child:not(:nth-child(6n)) .gm-back{box-shadow:1px 0 0 rgba(35,31,32,.12)}
-}
 @media (max-width:640px){.gm-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
+
+.ptf-solo{margin-top:60px}
+@media (max-width:640px){.ptf-solo{margin-top:40px}}
 
 .blk-more .links{margin-top:0}
 .blk-more .more{font-size:19px}
@@ -1652,8 +1643,11 @@ body.is-home #explore-solutions{max-width:none}
 @media (min-width:981px) and (max-width:1439px) and (hover:hover){.fam-cases .gm-row .gm-card{aspect-ratio:auto;height:420px}}
 
 
+.ptf-pair.ptf-solo{margin-top:34px}
+
+
 html[data-mode="nuit"] body.is-inner main{--ink:#f2f1ef;--body:rgba(255,255,255,.8);--muted:rgba(255,255,255,.66);--line:rgba(255,255,255,.14);color:var(--ink)}
-html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head-fig,.fig,.fam,.card-fig,.cert,.case,.hook,.lcard,.skills li,.ind-tile,.blk .blk-note,.g-item,.fc-fig,.ptile,.lgrid.compact,table.range,.cf-front,.cf-back,.doc-card,.callout-red,.prose th,.ptc-card,.litl,.cat-card,.ptf-pe,.rc-fig,.gm-front,.gm-back,.car-ctrl button,.chipsbar button,.filters button,.fsel select,.field input,.field select,.field textarea,.skill-nav a,.search-page form,.blk-tabgroup .xtabs > .tablist){--ink:#231F20;--body:#4B4A48;--muted:#706E6A;--line:rgba(35,31,32,.09)}
+html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head-fig,.fig,.fam,.card-fig,.cert,.case,.hook,.lcard,.skills li,.ind-tile,.blk .blk-note,.g-item,.fc-fig,.ptile,.lgrid.compact,table.range,.cf-front,.cf-back,.doc-card,.callout-red,.prose th,.ptc-card,.litl,.cat-card,.ptf-pe,.rc-fig,.gm-front,.gm-back,.car-ctrl button,.chipsbar button,.filters button,.fsel select,.field input,.field select,.field textarea,.skill-nav a,.search-page form,.blk-tabgroup .xtabs > .tablist){--ink:#231F20;--body:#231F20;--muted:#231F20;--line:rgba(35,31,32,.09)}
 html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head-fig,.fig,.fam,.card-fig,.cert,.case,.hook,.lcard,.skills li,.ind-tile,.blk .blk-note,.g-item,.fc-fig,.ptile,.lgrid.compact,table.range,.cf-front,.cf-back,.doc-card,.callout-red,.prose th,.ptc-card,.litl,.cat-card,.ptf-pe,.rc-fig,.gm-front,.gm-back){color:var(--ink)}
 html[data-mode="nuit"] body.is-inner .qa:not([open]) .qa-n{background:rgba(255,255,255,.2)}
 html[data-mode="nuit"] body.is-inner :is(.kicker,.filterbar .reset,.consent a){color:#fff}
@@ -1668,8 +1662,8 @@ html[data-mode="nuit"] body.is-inner .btn:not(.light):not(.ghost):not(.solid){ba
 html[data-mode="nuit"] body.is-inner .btn:not(.light):not(.ghost):not(.solid):hover{background:#fff;border-color:#fff;color:#231F20}
 html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head-fig,.fig,.fam,.card-fig,.cert,.case,.hook,.lcard,.skills li,.ind-tile,.blk .blk-note,.g-item,.fc-fig,.ptile,.lgrid.compact,table.range,.cf-front,.cf-back,.doc-card,.callout-red,.prose th,.ptc-card,.litl,.cat-card,.ptf-pe,.rc-fig,.gm-front,.gm-back) a.more{color:var(--red-deep)}
 html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head-fig,.fig,.fam,.card-fig,.cert,.case,.hook,.lcard,.skills li,.ind-tile,.blk .blk-note,.g-item,.fc-fig,.ptile,.lgrid.compact,table.range,.cf-front,.cf-back,.doc-card,.callout-red,.prose th,.ptc-card,.litl,.cat-card,.ptf-pe,.rc-fig,.gm-front,.gm-back) a.more span{color:inherit}
-html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head-fig,.fig,.fam,.card-fig,.cert,.case,.hook,.lcard,.skills li,.ind-tile,.blk .blk-note,.g-item,.fc-fig,.ptile,.lgrid.compact,table.range,.cf-front,.cf-back,.doc-card,.callout-red,.prose th,.ptc-card,.litl,.cat-card,.ptf-pe,.rc-fig,.gm-front,.gm-back) :is(.chips a,.tags a,.variants li:has(a),.g-tag){background:rgba(35,31,32,.07);color:#4B4A48}
-html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head-fig,.fig,.fam,.card-fig,.cert,.case,.hook,.lcard,.skills li,.ind-tile,.blk .blk-note,.g-item,.fc-fig,.ptile,.lgrid.compact,table.range,.cf-front,.cf-back,.doc-card,.callout-red,.prose th,.ptc-card,.litl,.cat-card,.ptf-pe,.rc-fig,.gm-front,.gm-back) .variants li a{color:#4B4A48}
+html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head-fig,.fig,.fam,.card-fig,.cert,.case,.hook,.lcard,.skills li,.ind-tile,.blk .blk-note,.g-item,.fc-fig,.ptile,.lgrid.compact,table.range,.cf-front,.cf-back,.doc-card,.callout-red,.prose th,.ptc-card,.litl,.cat-card,.ptf-pe,.rc-fig,.gm-front,.gm-back) :is(.chips a,.tags a,.variants li:has(a),.g-tag){background:rgba(35,31,32,.07);color:#231F20}
+html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head-fig,.fig,.fam,.card-fig,.cert,.case,.hook,.lcard,.skills li,.ind-tile,.blk .blk-note,.g-item,.fc-fig,.ptile,.lgrid.compact,table.range,.cf-front,.cf-back,.doc-card,.callout-red,.prose th,.ptc-card,.litl,.cat-card,.ptf-pe,.rc-fig,.gm-front,.gm-back) .variants li a{color:#231F20}
 html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head-fig,.fig,.fam,.card-fig,.cert,.case,.hook,.lcard,.skills li,.ind-tile,.blk .blk-note,.g-item,.fc-fig,.ptile,.lgrid.compact,table.range,.cf-front,.cf-back,.doc-card,.callout-red,.prose th,.ptc-card,.litl,.cat-card,.ptf-pe,.rc-fig,.gm-front,.gm-back) .btn:not(.light):not(.ghost):not(.solid){background:transparent;border-color:var(--red);color:var(--red-deep)}
 
 
@@ -1771,7 +1765,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-families"><h2 class="blk-title">Solutions for this fluid</h2><div class="ptf-pair"><div class="ptf ptf-div ptf-pe"><div class="ptf-in"><div class="ptf-front"><img src="assets/logo-descote-es-equipment-solutions.svg" alt="descote ES Equipment Solutions" width="1326" height="356"></div><div class="ptf-back"><h3><a href="solutions.html#pre-engineered">Pre-engineered solutions</a></h3><p>Bellows sealed globe valves 2500 and 2500AT with the bellows in the flow, gland packed globe valves 1500B, instrumentation valves 2020, and isolation valves for HCN storage tanks.</p><ul class="variants"><li><a href="solution-process-piping.html">Process / Piping</a></li><li><a href="solution-instrumentation.html">Instrumentation</a></li><li><a href="solution-storage.html">Storage</a></li></ul><p class="ptf-go"><a href="solutions.html#pre-engineered">Pre-engineered solutions<span aria-hidden="true">&nbsp;→</span></a></p></div></div></div><div class="ptf ptf-div ptf-tm"><div class="ptf-in"><div class="ptf-front"><img src="assets/logo-descote-ng-engineering-fond-sombre.svg" alt="descote NG Engineering" width="1326" height="356"></div><div class="ptf-back"><h3><a href="solution-tailor-made.html">Tailor-made engineering</a></h3><p>Heated jacketed valves, and any other valve your HCN process requires, developed with you.</p><p class="ptf-go"><a href="solution-tailor-made.html">How we engineer it<span aria-hidden="true">&nbsp;→</span></a></p></div></div></div></div></div>
+<div class="blk blk-families"><h2 class="blk-title">Solutions for this fluid</h2><div class="ptf-pair"><div class="ptf ptf-div ptf-pe"><div class="ptf-in"><div class="ptf-front"><img src="assets/logo-descote-es-equipment-solutions.svg" alt="descote ES Equipment Solutions" width="1326" height="356"></div><div class="ptf-back"><h3><a href="solutions.html#pre-engineered">Pre-engineered solutions</a></h3><p>Bellows sealed globe valves 2500 and 2500AT with the bellows in the flow, gland packed globe valves 1500B, instrumentation valves 2020, and isolation valves for HCN storage tanks.</p><ul class="variants"><li><a href="solution-process-piping.html">Process / Piping</a></li><li><a href="solution-instrumentation.html">Instrumentation</a></li><li><a href="solution-storage.html">Storage</a></li><li><a href="solution-transport.html">Transport</a></li></ul><p class="ptf-go"><a href="solutions.html#pre-engineered">Pre-engineered solutions<span aria-hidden="true">&nbsp;→</span></a></p></div></div></div><div class="ptf ptf-div ptf-tm"><div class="ptf-in"><div class="ptf-front"><img src="assets/logo-descote-ng-engineering-fond-sombre.svg" alt="descote NG Engineering" width="1326" height="356"></div><div class="ptf-back"><h3><a href="solution-tailor-made.html">Tailor-made engineering</a></h3><p>Heated jacketed valves, and any other valve your HCN process requires, developed with you.</p><p class="ptf-go"><a href="solution-tailor-made.html">How we engineer it<span aria-hidden="true">&nbsp;→</span></a></p></div></div></div></div></div>
       </div>
     </div>
   </section>
