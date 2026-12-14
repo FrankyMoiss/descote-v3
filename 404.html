@@ -1593,12 +1593,13 @@ body.is-home #explore-solutions{max-width:none}
 .gm-bname{margin:0;font-size:15px;line-height:1.25;font-weight:500;color:#231F20}
 .gm-type{margin:2px 0 0;font-size:12.5px;line-height:1.35;color:#231F20}
 .gm-text{margin:6px 0 0;font-size:13px;line-height:1.4;color:#231F20}
-.gm-v{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:1px}
+.gm-v{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:3px}
 .gm-v li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;column-gap:6px;margin:0;padding:1px 0;font-size:13px;line-height:1.35;color:#231F20;cursor:default}
 .gm-v li span{padding-left:11px;text-indent:-11px}
 .gm-v li b{font-weight:500;color:#231F20;text-align:right;white-space:nowrap}
 .gm-v li span::before{content:"";display:inline-block;border-style:solid;border-width:4px 0 4px 6px;
-  border-color:transparent;margin-right:5px;vertical-align:1px}
+  border-color:transparent;border-left-color:#9E9E9E;margin-right:5px;vertical-align:1px}
+
 .gm-v li.on span{color:#231F20;font-weight:500}
 .gm-v li.on span::before{border-left-color:#FF2222}
 .gm-note{margin:6px 0 0;font-size:13px;line-height:1.4;color:#231F20}
@@ -1644,8 +1645,16 @@ body.is-home #explore-solutions{max-width:none}
 .fam-cases{margin-top:34px}
 @media (min-width:981px) and (max-width:1439px) and (hover:hover){.fam-cases .gm-row .gm-card{aspect-ratio:auto;height:420px}}
 
+@media (min-width:981px){.fam-cases.few .gm-row .gm-card{grid-column:span 2}}
+@media (min-width:1440px) and (hover:hover){.fam-cases.few .gm-row .gm-card{aspect-ratio:8/7}}
+
 
 .ptf-pair.ptf-solo{margin-top:34px}
+
+.gm-row .gm-tm{grid-column:1/-1;display:grid}
+.gm-row .gm-tm .ptf{height:auto;min-height:300px}
+@media (min-width:981px){.gm-row .gm-tm{grid-column:span 3;margin-top:-1px}.gm-row .gm-tm .ptf{min-height:0}}
+@media (hover:none){.gm-row .gm-tm .ptf{min-height:0}}
 
 
 html[data-mode="nuit"] body.is-inner main{--ink:#F5F5F5;--body:rgba(255,255,255,.8);--muted:rgba(255,255,255,.66);--line:rgba(255,255,255,.14);color:var(--ink)}
